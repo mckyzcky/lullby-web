@@ -6,7 +6,7 @@ import supportMarkdown from "../assets/SUPPORT.md?raw";
 import termsMarkdown from "../assets/TERMS.md?raw";
 import { supabase } from "./supabase";
 
-const appStoreUrl = "https://apps.apple.com/us/search?term=Lullby";
+const appStoreUrl = "https://apps.apple.com/us/app/lullby/id6777150720";
 
 type Feature = {
     id: string;
@@ -340,7 +340,7 @@ function SiteFooter() {
     return (
         <footer className="site-footer">
             <div>
-                <p className="footer-brand">1.0.0 © 2026 Lullby</p>
+                <p className="footer-brand">1.0.1 © 2026 Lullby</p>
                 <a href="mailto:mckyzcky@gmail.com">mckyzcky@gmail.com</a>
             </div>
 
